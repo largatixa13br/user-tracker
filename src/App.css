@@ -1,0 +1,60 @@
+/* =========================================
+   .App
+   =========================================
+   Classe principal da aplicação
+*/
+.App {
+
+  /* Centraliza os textos horizontalmente */
+  text-align: center;
+
+  /* Adiciona espaçamento interno */
+  padding: 30px;
+}
+
+/* =========================================
+   button
+   =========================================
+   Estiliza o botão da aplicação
+*/
+button {
+
+  /* Espaçamento interno do botão
+     (vertical e horizontal) */
+  padding: 10px 20px;
+
+  /* Espaçamento abaixo do botão */
+  margin-bottom: 20px;
+
+  /* Remove a borda padrão */
+  border: none;
+
+  /* Arredonda os cantos do botão */
+  border-radius: 8px;
+
+  /* Define a cor de fundo azul */
+  background-color: #007bff;
+
+  /* Define a cor do texto */
+  color: white;
+
+  /* Muda o cursor para "mãozinha"
+     quando passa sobre o botão */
+  cursor: pointer;
+
+  /* Define o tamanho da fonte */
+  font-size: 16px;
+}
+
+/* =========================================
+   button:hover
+   =========================================
+   Efeito aplicado quando o mouse passa
+   sobre o botão
+*/
+button:hover {
+
+  /* Altera a cor do botão para um azul
+     mais escuro durante o hover */
+  background-color: #0056b3;
+}

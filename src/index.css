@@ -1,0 +1,16 @@
+/* =========================================
+   body
+   =========================================
+   Estiliza toda a página da aplicação
+*/
+body {
+
+  /* Remove a margem padrão do navegador */
+  margin: 0;
+
+  /* Define a fonte principal do texto */
+  font-family: Arial, sans-serif;
+
+  /* Define a cor de fundo da página */
+  background-color: #f4f4f4;
+}

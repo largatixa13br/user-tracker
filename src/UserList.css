@@ -1,0 +1,61 @@
+/* =========================================
+   .user-container
+   =========================================
+   Classe principal da caixa que contém
+   toda a lista de usuários online
+*/
+.user-container {
+
+  /* Define fundo branco para o container */
+  background-color: white;
+
+  /* Espaçamento interno entre o conteúdo
+     e as bordas da caixa */
+  padding: 20px;
+
+  /* Arredonda os cantos da caixa */
+  border-radius: 12px;
+
+  /* Define largura fixa da caixa */
+  width: 350px;
+
+  /* Centraliza horizontalmente na página */
+  margin: 0 auto;
+
+  /* Adiciona sombra suave ao redor da caixa */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* =========================================
+   ul
+   =========================================
+   Estiliza a lista de usuários
+*/
+ul {
+
+  /* Remove os marcadores padrão da lista */
+  list-style: none;
+
+  /* Remove espaçamento interno padrão */
+  padding: 0;
+}
+
+/* =========================================
+   li
+   =========================================
+   Estiliza cada usuário individualmente
+*/
+li {
+
+  /* Espaçamento interno dentro de cada item */
+  padding: 10px;
+
+  /* Espaçamento externo entre os itens */
+  margin: 5px 0;
+
+  /* Define cor de fundo cinza clara */
+  background-color: #e9ecef;
+
+  /* Arredonda os cantos dos itens */
+  border-radius: 6px;
+}
